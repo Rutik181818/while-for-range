@@ -1,0 +1,21 @@
+
+#for
+for i in range(2, 1000, 10):
+
+   print(i)
+
+
+#range
+num=list(range(13,100,2))
+
+print(num)
+
+
+
+#while
+A = 56
+
+while A <= 150:
+    print(A)
+    A += 20
+
